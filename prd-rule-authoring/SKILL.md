@@ -24,7 +24,7 @@ description: 编写或更新产品需求文档（PRD）、页面规则明细与�
 | 同一条规则多个页面/端在用 | `cross-cutting-rules.md` |
 | 写规则正文 | `page-rule-spec.md` |
 | 写产品需求说明书 | `product-requirements-spec.md` |
-| 正文和阅读层要同步 | `projection-and-governance.md` |
+| 正文和阅读层要同步；登记下游反馈（开发/测试提问、补充、裁剪） | `projection-and-governance.md` |
 | 完稿自检、交付前 | `quality-checklist.md` |
 | 一次改很多篇 | `batch-refactor-playbook.md` |
 
